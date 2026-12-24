@@ -2,10 +2,12 @@
 
 A Telegram bot that keeps one shopping list for two people.
 
-- **Add:** send any message, e.g. `milk, eggs, bread` (commas or new lines add several).
+- **Add:** send any message, e.g. `milk, eggs, bread` (commas or new lines add several). Your message disappears and the list updates, so the chat only ever shows the list.
 - **Tick off:** tap an item. Tap again to untick.
+- **Fix or remove:** tap "Edit", then tap an item to type its new name, or 🗑 to delete it.
+- **Both of you see changes:** the list in each person's chat updates when either of you changes it.
 - **Clear:** "Remove ticked" deletes bought items; "Clear all" empties the list (asks first).
-- `/list` shows the list, `/myid` shows your Telegram ID.
+- `/list` brings the list back to the bottom of the chat, `/myid` shows your Telegram ID.
 
 ## 1. Get a bot token
 
